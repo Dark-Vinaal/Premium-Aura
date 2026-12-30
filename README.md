@@ -202,7 +202,7 @@ export default nextConfig;
 
 </details>
 
-> ⭐ If you found this project useful, consider giving it a star and sharing it with fellow developers!
+> ⭐ *If you found this project useful, consider giving it a star and sharing it with fellow developers!*
 
 <div align="center">
 
